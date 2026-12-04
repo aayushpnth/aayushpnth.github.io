@@ -14,6 +14,6 @@ An interactive, click-through map of an enterprise Active Directory penetration 
 
 ## Threatlas
 
-A browser-based security architecture diagram studio for engineers who've outgrown draw.io. Build web, API, firewall, cloud, and endpoint designs from a 60+ security-specific icon set, then show exactly how traffic moves — encrypted flows, data paths, and where an attacker strikes first — with animated, hop-by-hop connections and trust-boundary zones. Resizable icons, light and dark themes, ready-made templates, PNG/SVG/JSON export, and shareable links. Built for security and IT teams who need their diagrams to speak their language.
+A browser-based security architecture diagram studio for engineers who've outgrown draw.io. Build web, API, firewall, cloud, and endpoint designs from a 60+ security-specific icon set, then show exactly how traffic moves encrypted flows, data paths, and where an attacker strikes first with animated, hop-by-hop connections and trust-boundary zones. Resizable icons, light and dark themes, ready-made templates, PNG/SVG/JSON export, and shareable links. Built for security and IT teams who need their diagrams to speak their language.
 
 [Open the project](/projects/threatlas.html){: .btn .btn-primary target="_blank" }
